@@ -1,0 +1,27 @@
+{
+  "name": "react-order-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:cypress": "cypress open --component",
+    "test:cypress:run": "cypress run --component",
+    "test:playwright": "playwright test -c playwright-ct.config.js",
+    "test:playwright:ui": "playwright test -c playwright-ct.config.js --ui"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/experimental-ct-react": "^1.47.0",
+    "@testing-library/cypress": "^10.0.2",
+    "@vitejs/plugin-react": "^4.3.1",
+    "cypress": "^13.14.0",
+    "miragejs": "^0.1.48",
+    "vite": "^5.4.0"
+  }
+}

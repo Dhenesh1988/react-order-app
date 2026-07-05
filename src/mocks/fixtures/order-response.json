@@ -1,0 +1,6 @@
+{
+  "orderId": "sample-order-id",
+  "items": [
+    { "id": "1", "name": "Wireless Mouse", "price": 25, "quantity": 1 }
+  ]
+}

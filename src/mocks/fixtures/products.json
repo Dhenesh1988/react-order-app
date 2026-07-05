@@ -1,0 +1,6 @@
+[
+  { "id": "1", "name": "Wireless Mouse", "price": 25 },
+  { "id": "2", "name": "Mechanical Keyboard", "price": 89 },
+  { "id": "3", "name": "USB-C Hub", "price": 40 },
+  { "id": "4", "name": "Monitor Stand", "price": 35 }
+]
